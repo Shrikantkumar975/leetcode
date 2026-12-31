@@ -744,6 +744,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/Shrikantkumar975/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Shrikantkumar975/leetcode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrikantkumar975/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Shrikantkumar975/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Shrikantkumar975/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2374-node-with-highest-edge-score](https://github.com/Shrikantkumar975/leetcode/tree/main/2374-node-with-highest-edge-score/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shrikantkumar975/leetcode/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
